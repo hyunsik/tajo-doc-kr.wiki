@@ -1,0 +1,1 @@
+![Apache Tajo Logo](http://tajo.apache.org/images/tajo_logo.png)
